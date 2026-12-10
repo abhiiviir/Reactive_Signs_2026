@@ -1,3 +1,6 @@
+// ZHdK – Reactive Signs 2026 — "Symbiotic Disarray"
+// Development: Wig Abhivir, Schori Robert
+
 const CONFIG = {
   seed: 1907,
 
